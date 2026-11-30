@@ -105,6 +105,10 @@ public class Evento {
         return valor.trim();
     }
     public int getIdEvento() { return idEvento; }
+    public String getDescripcion() { return descripcion; }
+    public String getEstado() { return estado; }
+    public int getCupoMaximo() { return cupoMaximo; }
+    public Categoria getCategoria() { return categoria; }
     public String getNombre() { return nombre; }
     public LocalDate getFecha() { return fecha; }
     public Espacio getEspacio() { return espacio; }
