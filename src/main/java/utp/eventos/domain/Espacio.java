@@ -58,4 +58,7 @@ public class Espacio {
     public boolean tieneCapacidad(int cupoRequerido) {
         return cupoRequerido >= 0 && capacidad >= cupoRequerido;
     }
+    public String getNombre() { return nombre; }
+    public String getUbicacion() { return ubicacion; }
+    public int getCapacidad() { return capacidad; }
 }
