@@ -22,4 +22,5 @@ public class Categoria {
     void agregar(Evento evento) { if (!eventos.contains(evento)) eventos.add(evento); }
     void quitar(Evento evento) { eventos.remove(evento); }
     public List<Evento> obtenerEventos() { return Collections.unmodifiableList(eventos); }
+    public String getNombre() { return nombre; }
 }
