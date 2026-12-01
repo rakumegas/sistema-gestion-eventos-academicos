@@ -16,6 +16,7 @@ Sistema académico prototipo, de consola, para administrar eventos, participante
 - La verificación automática se separó de `App.java` y ahora vive en `src/test/java/utp/eventos/Pruebas.java`, que se ejecuta de forma independiente.
 - Se agregaron getters de solo lectura en `Evento`, `Espacio` y `Categoria` para poder mostrar sus datos en el menú. La lógica de las clases no cambió.
 - Se agregó `.gitignore` (excluye `out/` y los `reporte_evento_*.txt`).
+- Ahora hay una alterantiva con UI de app.
 
 ## Estructura
 - `src/main/java/utp/eventos/domain/`: 10 clases del diseño UML con atributos, constructores y métodos.
